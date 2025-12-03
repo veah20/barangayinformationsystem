@@ -1,0 +1,6 @@
+[build]
+provider = "nixpacks"
+
+[deploy]
+startCommand = "bash start.sh"
+restartPolicyMaxRetries = 3
